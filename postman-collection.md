@@ -183,7 +183,7 @@ Below the postman collection in which you can find examples of requests to consu
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:5001/api/v1/gen_token?user=diego&description=A token to authenticate to websocket server",
+					"raw": "http://localhost:5001/api/v1/gen_token?user=omar&description=A token to authenticate to websocket server",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -197,7 +197,7 @@ Below the postman collection in which you can find examples of requests to consu
 					"query": [
 						{
 							"key": "user",
-							"value": "diego"
+							"value": "omar"
 						},
 						{
 							"key": "description",
@@ -350,6 +350,93 @@ Below the postman collection in which you can find examples of requests to consu
 					],
 					"cookie": [],
 					"body": "{\n    \"message\": \"Topic created\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Delete topic",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"topic_name\": \"new_topic\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5001/api/v1/topics",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"v1",
+						"topics"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Delete topic",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"topic_name\": \"new_topic\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5001/api/v1/topics",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5001",
+							"path": [
+								"api",
+								"v1",
+								"topics"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/2.2.2 Python/3.10.7"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 29 Apr 2023 03:55:08 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "28"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Topic deleted\"\n}"
 				}
 			]
 		}
