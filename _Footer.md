@@ -1,3 +1,3 @@
 <footer>
-    Websockets &copy; Diego Martinez and Guillermo Ortega
+    Websockets &copy; Diego Martinez
 </footer>
