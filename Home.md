@@ -1,4 +1,5 @@
 <p align="center">
+  <img width="300" src="https://github.com/dmtzs/WebSockets/blob/master/websocketimg.png" alt="logo">
   <h1 align="center" style="margin: 0 auto 0 auto;">Websockets wiki</h1>
   <h5 align="center" style="margin: 0 auto 0 auto;">Official Websockets wiki</h5>
 </p>
